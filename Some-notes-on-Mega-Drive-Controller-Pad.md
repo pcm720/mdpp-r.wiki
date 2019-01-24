@@ -18,8 +18,8 @@
   - fifth (LOW) is 7.3 us
   - sixth (HIGH) is 6.25 us
   - seventh (LOW) is 7 us
-3. 6-button Select cycle length is around 50-100 us (50 for Streets of Rage 3, 84 for Street Fighter 2)
-4. Pad internal reset is 2 ms (according to SEGA specifications on 6-button pad)
+3. 6-button pad Select cycle length is around 50-100 us (50 for Streets of Rage 3, 84 for Street Fighter 2)
+4. Pad internal reset is 2 ms (according to SEGA specifications on 6-button pad), after this amount of time the pad will reset to state 0
 5. Some 3-button pad-only games pulse Select line multiple times in 2 ms interval, triggering 6-button pad to output more than two states.  
 For example, Ms. Pac-Man pulses Select line thrice in 100 us interval. This behaviour is considered incorrect. These pulses can be ignored by delaying for more than 100 us after the first level change.
 6. It takes ~200-600 ns for 6-button pad to update its output after Select level change.
