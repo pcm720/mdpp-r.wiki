@@ -1,6 +1,6 @@
 1. Select idles in HIGH state in official games. Unlicensed "games" like Everdrive and chinese multicarts actually read pads incorrectly, leaving Select pulled down after reading.
 2. For 3-button mode, Select pulse length is 6-6.5 us.
-3. For 6-button mode, Select period is non-uniform and depends on the game.
+3. For 6-button mode, Select period is non-uniform and depends on the game:
 - For Street Fighter 2, select cycle is as follows:
   - Select is active high
   - first select pulse (to LOW state) is 25 us
