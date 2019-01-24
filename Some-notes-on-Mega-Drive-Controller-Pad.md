@@ -1,4 +1,3 @@
-# Some notes on Mega Drive Controller Pad
 1. Select idles in HIGH state in official games. Unlicensed "games" like Everdrive and chinese multicarts actually read pads incorrectly, leaving Select pulled down after reading.
 2. For 3-button mode, Select pulse length is 6-6.5 us. For 6-button mode, Select period is non-uniform and depends on the game.
 - For Street Fighter 2, select cycle is as follows:
